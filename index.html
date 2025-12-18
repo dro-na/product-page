@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeless Watches</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <!-- header/logo -->
+      <h1 class="logo">TIMELESS WATCHES</h1>
+
+      <!-- search-bar -->
+      <div class="search">
+        <form class="search" role="search">
+          <input type="search" id="search" placeholder="Search..." />
+          <button aria-label="Search" class="search-btn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <g fill="none">
+                <path
+                  fill="currentColor"
+                  d="M18 11a7 7 0 1 1-14 0a7 7 0 0 1 14 0"
+                />
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                  d="m20 20l-2-2"
+                />
+              </g>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- nav-list -->
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Brands</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <span class="open">☰</span>
+          <span class="close">✕</span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="main-container">
+      <div class="watch-images">
+        <div class="main-watch">
+          <img src="images/goldWatch.avif" alt="gold watch picture" />
+        </div>
+        <div class="watch-list">
+          <img src="images/watch6.webp" alt="" />
+          <img src="images/watch3.jpg" alt="" />
+          <img src="images/watch4.webp" alt="" />
+          <img src="images/watch5.avif" alt="" />
+          <img src="images/watch6.webp" alt="" />
+        </div>
+      </div>
+      <div class="watch-description">
+        <h1>Elegant Luxury Watch</h1>
+        <p>PRESITGE TIME CO.</p>
+        <div class="price">
+          <span><b>$499.99</b></span>
+          <span style="color: gray;"><s>$799.99</s></span>
+          <span><b>38% OFF</b></span>
+        </div>
+
+        <div class="w-description">
+          <p>
+            This luxurious timepiece combines elegance with precision
+            craftsmanship. Perfect for formal occasions or everyday wear, it
+            features premium materials and impecable design
+          </p>
+        </div>
+
+        <!-- Ratings Section -->
+        <div class="ratings">
+          <span class="star">⭐</span>
+          <span class="star">⭐</span>
+          <span class="star">⭐</span>
+          <span class="star">⭐</span>
+          <span class="star">⭐</span>
+          <span>Rated 4.8/5 (256 reviews)</span>
+        </div>
+
+        <div class="quantity-selector">
+          <button id="decreaseQuantity">-</button>
+          <input type="number" id="quantity" value="1" min="1" />
+          <button id="increaseQuantity">+</button>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+
+
+
+        <div class="promotion">
+          <h3>Limited-Time Offer!</h3>
+          <p>
+            Get an additional 10% off your first purchase when you sign up for
+            our newsletter.
+          </p>
+          <button class="promo-btn">Sign Up Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div style="margin-bottom: 40em;"></div> -->
+    <script src="script.js"></script>
+  </body>
+</html>
